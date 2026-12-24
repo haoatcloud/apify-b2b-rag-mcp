@@ -10,10 +10,9 @@
   },
   "packages": [
     {
-      "registryType": "npm",
-      "identifier": "apify-b2b-rag-mcp",
-      "version": "0.1.0",
-      "runtimeHint": "npx",
+      "registryType": "mcpb",
+      "identifier": "https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/download/v0.1.0/apify-b2b-rag-mcp-0.1.0.mcpb",
+      "fileSha256": "92f76c3416880cce758eba13905442d460a0ed968737001e6b31c53a0aa20bd4",
       "transport": {
         "type": "stdio"
       },

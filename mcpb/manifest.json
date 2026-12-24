@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/modelcontextprotocol/mcpb/main/schemas/mcpb-manifest-v0.3.schema.json",
+  "manifest_version": "0.3",
+  "name": "apify-b2b-rag-mcp",
+  "display_name": "Apify B2B & RAG MCP Server",
+  "version": "0.1.0",
+  "description": "MCP tools for five Apify Actors: ATS jobs, B2B enrichment, PDF to Markdown, image OCR and podcasts.",
+  "long_description": "Runs five public Apify Actors from the haoatcloud account through the Apify REST API using your own APIFY_TOKEN: ATS public job scraping (Greenhouse, Lever, Ashby, Workday), B2B website enrichment, PDF to Markdown for RAG, image OCR to Markdown, and podcast audio transcription.",
+  "author": {
+    "name": "Hao Wu",
+    "url": "https://github.com/haoatcloud"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haoatcloud/apify-b2b-rag-mcp"
+  },
+  "homepage": "https://github.com/haoatcloud/apify-b2b-rag-mcp#readme",
+  "server": {
+    "type": "node",
+    "entry_point": "dist/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/dist/index.js"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "scrape_ats_jobs",
+      "description": "Fetch live public job postings from Greenhouse, Lever, Ashby and Workday career boards."
+    },
+    {
+      "name": "enrich_b2b_websites",
+      "description": "Enrich company domains with public website data such as contacts, tech stack, ATS and pricing."
+    },
+    {
+      "name": "convert_pdf_to_markdown",
+      "description": "Convert text-based PDFs into Markdown with tables and page-aware RAG chunks."
+    },
+    {
+      "name": "ocr_image_to_markdown",
+      "description": "Recognize text in images and screenshots and return text and Markdown."
+    },
+    {
+      "name": "transcribe_podcast_audio",
+      "description": "Transcribe podcast episodes from RSS feeds, Apple Podcasts links or audio files."
+    }
+  ],
+  "keywords": [
+    "mcp",
+    "apify",
+    "ats",
+    "b2b",
+    "pdf",
+    "ocr",
+    "transcription",
+    "rag"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "runtimes": {
+      "node": ">=20.0.0"
+    },
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ]
+  },
+  "user_config": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/settings/integrations. Required to run tools.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

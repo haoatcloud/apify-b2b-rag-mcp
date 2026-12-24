@@ -38,23 +38,15 @@ Each tool accepts the public input fields of its Actor, plus two optional execut
 - Node.js 20 or newer (or Docker).
 - An Apify account and API token from [Apify Console → Settings → API & Integrations](https://console.apify.com/settings/integrations). The token is read from the `APIFY_TOKEN` environment variable and sent only as an `Authorization: Bearer` header.
 
-## Configuration
+## Installation
 
-### npx
+### MCPB bundle (recommended for desktop clients that support MCP Bundles)
 
-```json
-{
-  "mcpServers": {
-    "apify-b2b-rag": {
-      "command": "npx",
-      "args": ["-y", "apify-b2b-rag-mcp"],
-      "env": {
-        "APIFY_TOKEN": "<your-apify-token>"
-      }
-    }
-  }
-}
-```
+1. Download `apify-b2b-rag-mcp-0.1.0.mcpb` from the [v0.1.0 release](https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/tag/v0.1.0).
+2. Open the file with an MCPB-compatible client, or unpack it and run `node dist/index.js`.
+3. Enter your Apify API token when asked. It is stored as a sensitive setting and passed to the server as `APIFY_TOKEN`.
+
+The bundle includes the compiled server and its production dependencies, so no `npm install` is needed. Node.js 20 or newer is required.
 
 ### From source
 
@@ -144,7 +136,10 @@ npm run typecheck
 npm run build
 npm test
 npm run smoke:stdio
+npm run build:mcpb
 ```
+
+`npm run build:mcpb` creates `apify-b2b-rag-mcp-<version>.mcpb` and prints its SHA-256. The bundle is built reproducibly, so the same source produces the same hash.
 
 `npm run smoke:stdio` starts the built server over stdio, performs the MCP handshake and prints `tools/list`. It does not need an Apify token.
 
