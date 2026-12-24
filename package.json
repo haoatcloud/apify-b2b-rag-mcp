@@ -2,7 +2,7 @@
   "name": "apify-b2b-rag-mcp",
   "version": "0.1.0",
   "description": "MCP server that exposes five haoatcloud Apify Actors for ATS job scraping, B2B website enrichment, PDF-to-Markdown, image OCR and podcast transcription.",
-  "mcpName": "io.github.haoatcloud-apify/apify-b2b-rag-mcp",
+  "mcpName": "io.github.a-hao-1234/apify-b2b-rag-mcp",
   "license": "MIT",
   "author": "Hao Wu",
   "type": "module",
@@ -35,11 +35,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/haoatcloud-apify/apify-b2b-rag-mcp.git"
+    "url": "git+https://github.com/a-hao-1234/apify-b2b-rag-mcp.git"
   },
-  "homepage": "https://github.com/haoatcloud-apify/apify-b2b-rag-mcp#readme",
+  "homepage": "https://github.com/a-hao-1234/apify-b2b-rag-mcp#readme",
   "bugs": {
-    "url": "https://github.com/haoatcloud-apify/apify-b2b-rag-mcp/issues"
+    "url": "https://github.com/a-hao-1234/apify-b2b-rag-mcp/issues"
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json && node scripts/add-shebang.mjs",
