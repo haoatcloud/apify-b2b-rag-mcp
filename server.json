@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.haoatcloud-apify/apify-b2b-rag-mcp",
+  "title": "Apify B2B & RAG MCP Server",
+  "description": "MCP tools for five Apify Actors: ATS jobs, B2B enrichment, PDF to Markdown, image OCR and podcasts.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/haoatcloud-apify/apify-b2b-rag-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "apify-b2b-rag-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from https://console.apify.com/settings/integrations. Required to run tools.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

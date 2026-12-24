@@ -1,0 +1,59 @@
+{
+  "name": "apify-b2b-rag-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that exposes five haoatcloud Apify Actors for ATS job scraping, B2B website enrichment, PDF-to-Markdown, image OCR and podcast transcription.",
+  "mcpName": "io.github.haoatcloud-apify/apify-b2b-rag-mcp",
+  "license": "MIT",
+  "author": "Hao Wu",
+  "type": "module",
+  "bin": {
+    "apify-b2b-rag-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "ats",
+    "jobs",
+    "b2b",
+    "lead-enrichment",
+    "pdf",
+    "markdown",
+    "ocr",
+    "transcription",
+    "rag"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haoatcloud-apify/apify-b2b-rag-mcp.git"
+  },
+  "homepage": "https://github.com/haoatcloud-apify/apify-b2b-rag-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/haoatcloud-apify/apify-b2b-rag-mcp/issues"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node scripts/add-shebang.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test \"tests/**/*.test.mjs\"",
+    "smoke:stdio": "npm run build && node scripts/stdio-smoke.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
