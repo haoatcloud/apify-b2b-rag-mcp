@@ -30,7 +30,7 @@ Each tool accepts the public input fields of its Actor, plus two optional execut
 | `transcribe_podcast_audio` | `urls`, `maxEpisodesPerFeed`, `maxDurationSeconds`, `modelSize`, `language`, `useNativeTranscript`, `includeSrt`, `includeVtt`, `includeSegments`, `vadFilter`, `timeoutSecs` |
 
 <!-- Glama listing badge: replace OWNER/REPO with the Glama listing path once the server is listed.
-[![a-hao-1234/apify-b2b-rag-mcp MCP server](https://glama.ai/mcp/servers/a-hao-1234/apify-b2b-rag-mcp/badges/score.svg)](https://glama.ai/mcp/servers/a-hao-1234/apify-b2b-rag-mcp)
+[![haoatcloud/apify-b2b-rag-mcp MCP server](https://glama.ai/mcp/servers/haoatcloud/apify-b2b-rag-mcp/badges/score.svg)](https://glama.ai/mcp/servers/haoatcloud/apify-b2b-rag-mcp)
 -->
 
 ## Prerequisites
@@ -59,7 +59,7 @@ Each tool accepts the public input fields of its Actor, plus two optional execut
 ### From source
 
 ```bash
-git clone https://github.com/a-hao-1234/apify-b2b-rag-mcp.git
+git clone https://github.com/haoatcloud/apify-b2b-rag-mcp.git
 cd apify-b2b-rag-mcp
 npm ci
 npm run build
