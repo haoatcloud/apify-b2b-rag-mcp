@@ -3,7 +3,7 @@
   "manifest_version": "0.3",
   "name": "apify-b2b-rag-mcp",
   "display_name": "Apify B2B & RAG MCP Server",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP tools for five Apify Actors: ATS jobs, B2B enrichment, PDF to Markdown, image OCR and podcasts.",
   "long_description": "Runs five public Apify Actors from the haoatcloud account through the Apify REST API using your own APIFY_TOKEN: ATS public job scraping (Greenhouse, Lever, Ashby, Workday), B2B website enrichment, PDF to Markdown for RAG, image OCR to Markdown, and podcast audio transcription.",
   "author": {

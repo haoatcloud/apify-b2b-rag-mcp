@@ -3,7 +3,7 @@
   "name": "io.github.haoatcloud/apify-b2b-rag-mcp",
   "title": "Apify B2B & RAG MCP Server",
   "description": "MCP tools for five Apify Actors: ATS jobs, B2B enrichment, PDF to Markdown, image OCR and podcasts.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/haoatcloud/apify-b2b-rag-mcp#readme",
   "icons": [
     {
@@ -28,8 +28,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/download/v0.1.0/apify-b2b-rag-mcp-0.1.0.mcpb",
-      "fileSha256": "92f76c3416880cce758eba13905442d460a0ed968737001e6b31c53a0aa20bd4",
+      "identifier": "https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/download/v0.1.1/apify-b2b-rag-mcp-0.1.1.mcpb",
+      "fileSha256": "48bab2c053c5e57abc86b8bd097fa84d2039e2a3a6dd5a56985f3c5a7797fb07",
       "transport": {
         "type": "stdio"
       },

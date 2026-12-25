@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://registry.modelcontextprotocol.io/?q=io.github.haoatcloud%2Fapify-b2b-rag-mcp"><img src="https://img.shields.io/badge/MCP_Registry-io.github.haoatcloud%2Fapify--b2b--rag--mcp-0F172A?style=flat-square" alt="Listed in the official MCP Registry"></a>
-  <a href="https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/tag/v0.1.0"><img src="https://img.shields.io/github/v/release/haoatcloud/apify-b2b-rag-mcp?style=flat-square&label=release&color=0D9488" alt="Release v0.1.0"></a>
+  <a href="https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/tag/v0.1.1"><img src="https://img.shields.io/github/v/release/haoatcloud/apify-b2b-rag-mcp?style=flat-square&label=release&color=0D9488" alt="Release v0.1.1"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0F172A?style=flat-square" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/node-%3E%3D20-0F172A?style=flat-square" alt="Node.js 20 or newer">
   <img src="https://img.shields.io/badge/tools-5-0EA5E9?style=flat-square" alt="5 tools">
@@ -19,7 +19,7 @@
 <p align="center">
   <a href="#quick-start-60-second-setup">Quick start</a> ·
   <a href="#tools-and-pricing">Tools and pricing</a> ·
-  <a href="https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/download/v0.1.0/apify-b2b-rag-mcp-0.1.0.mcpb">Download .mcpb</a> ·
+  <a href="https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/download/v0.1.1/apify-b2b-rag-mcp-0.1.1.mcpb">Download .mcpb</a> ·
   <a href="https://apify.com/haoatcloud">Apify profile</a>
 </p>
 
@@ -74,7 +74,7 @@ You need:
 
 ### Option 1: MCPB bundle (recommended for desktop clients that support MCP Bundles)
 
-1. Download [`apify-b2b-rag-mcp-0.1.0.mcpb`](https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/download/v0.1.0/apify-b2b-rag-mcp-0.1.0.mcpb) from the [v0.1.0 release](https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/tag/v0.1.0).
+1. Download [`apify-b2b-rag-mcp-0.1.1.mcpb`](https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/download/v0.1.1/apify-b2b-rag-mcp-0.1.1.mcpb) from the [v0.1.1 release](https://github.com/haoatcloud/apify-b2b-rag-mcp/releases/tag/v0.1.1).
 2. Open the file with an MCPB-compatible client, or unpack it and run `node dist/index.js`.
 3. Enter your Apify API token when asked. It is stored as a sensitive setting and passed to the server as `APIFY_TOKEN`.
 
